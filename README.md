@@ -19,6 +19,11 @@ series by Reinventing D Wheel, then went further in two directions:
 
 What was changed compared to the series, and why, is in [NOTES.md](NOTES.md).
 
+## Development and attribution
+
+The visible commit history is primarily authored by Claude. This project also builds on the CodeCrafters challenge and tutorial linked above; the implementation changes are documented in `NOTES.md`.
+
+
 ## What works
 
 - **Strings:** `GET`, `SET` (with `NX`, `XX`, `GET`, `EX`, `PX`, `EXAT`, `PXAT`, `KEEPTTL`), `MGET`, `MSET`,
